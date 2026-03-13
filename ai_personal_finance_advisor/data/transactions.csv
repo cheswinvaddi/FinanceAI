@@ -1,0 +1,1553 @@
+date,amount,merchant,category
+2025-03-01,4847.3,Employer Inc,Income
+2025-03-02,1327.88,Landlord LLC,Bills
+2025-03-05,110.8,City Utilities,Bills
+2025-03-11,40.02,Train Ticket,Transport
+2025-03-11,14.69,Bus Fare,Transport
+2025-03-11,38.36,Subway,Transport
+2025-03-12,148.81,Gym,Health
+2025-03-13,32.5,Movie Theater,Entertainment
+2025-03-14,148.2,Clothing Store,Shopping
+2025-03-14,1230.45,Concert,Entertainment
+2025-03-14,52.98,Gym,Health
+2025-03-15,254.96,Clothing Store,Shopping
+2025-03-15,80.81,Fast Food,Food
+2025-03-15,41.43,Doctor,Health
+2025-03-15,65.19,Doctor,Health
+2025-03-15,15.99,Netflix,Entertainment
+2025-03-16,40.2,Fast Food,Food
+2025-03-16,284.25,Electronics,Shopping
+2025-03-16,99.03,Spotify,Entertainment
+2025-03-17,136.5,Movie Theater,Entertainment
+2025-03-17,198.74,Doctor,Health
+2025-03-18,37.73,Amazon,Shopping
+2025-03-18,184.59,Electronics,Shopping
+2025-03-18,87.34,Bookstore,Shopping
+2025-03-18,250.12,Bookstore,Shopping
+2025-03-18,1092.4,Pharmacy,Health
+2025-03-18,134.93,Gym,Health
+2025-03-19,18.3,Bus Fare,Transport
+2025-03-20,35.11,Movie Theater,Entertainment
+2025-03-20,17.84,Restaurant,Food
+2025-03-20,81.9,Supermarket,Food
+2025-03-21,76.9,Coffee Shop,Food
+2025-03-21,87.09,Grocery Store,Food
+2025-03-22,86.87,Fast Food,Food
+2025-03-22,104.02,Concert,Entertainment
+2025-03-22,84.93,Bookstore,Shopping
+2025-03-22,67.53,Supermarket,Food
+2025-03-22,7.75,Fast Food,Food
+2025-03-23,137.64,Electronics,Shopping
+2025-03-24,173.72,Gym,Health
+2025-03-24,20.16,Pharmacy,Health
+2025-03-25,57.55,Movie Theater,Entertainment
+2025-03-25,93.49,Netflix,Entertainment
+2025-03-25,84.71,Netflix,Entertainment
+2025-03-27,12.46,Train Ticket,Transport
+2025-03-27,88.47,Coffee Shop,Food
+2025-03-29,12.49,Train Ticket,Transport
+2025-03-29,30.69,Concert,Entertainment
+2025-03-29,39.89,Gas Station,Transport
+2025-03-29,55.65,Spotify,Entertainment
+2025-03-30,56.73,Doctor,Health
+2025-03-30,18.23,Subway,Transport
+2025-03-31,43.53,Gas Station,Transport
+2025-03-31,53.17,Train Ticket,Transport
+2025-03-31,141.54,Clothing Store,Shopping
+2025-03-31,19.53,Bus Fare,Transport
+2025-03-31,1105.16,Fast Food,Food
+2025-03-31,44.84,Bus Fare,Transport
+2025-03-31,58.85,Uber,Transport
+2025-04-01,4712.4,Employer Inc,Income
+2025-04-01,26.07,Coffee Shop,Food
+2025-04-02,201.38,Electronics,Shopping
+2025-04-02,33.2,Bus Fare,Transport
+2025-04-02,298.66,Amazon,Shopping
+2025-04-02,47.95,Amazon,Shopping
+2025-04-02,39.03,Fast Food,Food
+2025-04-02,49.3,Coffee Shop,Food
+2025-04-02,1333.07,Landlord LLC,Bills
+2025-04-02,11.42,Grocery Store,Food
+2025-04-02,41.38,Supermarket,Food
+2025-04-03,78.6,Supermarket,Food
+2025-04-03,233.99,Amazon,Shopping
+2025-04-03,54.59,Fast Food,Food
+2025-04-03,37.6,Clothing Store,Shopping
+2025-04-03,82.89,Movie Theater,Entertainment
+2025-04-03,289.29,Electronics,Shopping
+2025-04-03,65.41,Movie Theater,Entertainment
+2025-04-03,57.03,Electronics,Shopping
+2025-04-03,144.59,Concert,Entertainment
+2025-04-05,54.1,Bus Fare,Transport
+2025-04-05,41.98,Movie Theater,Entertainment
+2025-04-05,11.01,Grocery Store,Food
+2025-04-05,123.25,Pharmacy,Health
+2025-04-05,36.03,Concert,Entertainment
+2025-04-05,189.93,City Utilities,Bills
+2025-04-05,125.53,Movie Theater,Entertainment
+2025-04-05,151.94,Amazon,Shopping
+2025-04-05,146.78,Concert,Entertainment
+2025-04-05,50.51,Subway,Transport
+2025-04-05,93.81,Gym,Health
+2025-04-06,32.18,Restaurant,Food
+2025-04-06,21.5,Uber,Transport
+2025-04-06,82.26,Concert,Entertainment
+2025-04-07,16.64,Coffee Shop,Food
+2025-04-07,31.72,Doctor,Health
+2025-04-08,40.46,Electronics,Shopping
+2025-04-08,65.89,Fast Food,Food
+2025-04-08,146.91,Electronics,Shopping
+2025-04-09,64.73,Clothing Store,Shopping
+2025-04-09,236.85,Bookstore,Shopping
+2025-04-09,74.93,Spotify,Entertainment
+2025-04-09,40.42,Grocery Store,Food
+2025-04-10,138.29,Clothing Store,Shopping
+2025-04-10,49.51,Bus Fare,Transport
+2025-04-10,68.74,Restaurant,Food
+2025-04-10,48.49,Gas Station,Transport
+2025-04-10,35.51,Uber,Transport
+2025-04-10,190.82,Gym,Health
+2025-04-10,8.31,Grocery Store,Food
+2025-04-11,167.07,Gym,Health
+2025-04-11,34.58,Spotify,Entertainment
+2025-04-11,60.71,Grocery Store,Food
+2025-04-11,128.34,Movie Theater,Entertainment
+2025-04-11,155.51,Gym,Health
+2025-04-11,14.6,Bus Fare,Transport
+2025-04-12,57.23,Subway,Transport
+2025-04-12,59.02,Bus Fare,Transport
+2025-04-12,65.78,Movie Theater,Entertainment
+2025-04-12,122.1,Gym,Health
+2025-04-12,96.46,Restaurant,Food
+2025-04-13,37.09,Subway,Transport
+2025-04-14,128.67,Concert,Entertainment
+2025-04-15,243.97,Electronics,Shopping
+2025-04-15,132.45,Gym,Health
+2025-04-15,94.26,Amazon,Shopping
+2025-04-15,70.55,Restaurant,Food
+2025-04-15,54.76,Spotify,Entertainment
+2025-04-15,20.5,Pharmacy,Health
+2025-04-15,34.76,Fast Food,Food
+2025-04-15,16.3,Fast Food,Food
+2025-04-15,51.79,Spotify,Entertainment
+2025-04-15,77.65,Supermarket,Food
+2025-04-15,15.99,Netflix,Entertainment
+2025-04-15,11.22,Bus Fare,Transport
+2025-04-15,63.07,Fast Food,Food
+2025-04-16,185.64,Gym,Health
+2025-04-16,48.27,Train Ticket,Transport
+2025-04-16,21.91,Supermarket,Food
+2025-04-16,115.12,Pharmacy,Health
+2025-04-16,133.1,Bookstore,Shopping
+2025-04-17,116.78,Netflix,Entertainment
+2025-04-18,17.68,Grocery Store,Food
+2025-04-18,109.06,Electronics,Shopping
+2025-04-18,122.73,Pharmacy,Health
+2025-04-18,61.87,Pharmacy,Health
+2025-04-18,69.0,Fast Food,Food
+2025-04-18,111.93,Pharmacy,Health
+2025-04-18,38.86,Train Ticket,Transport
+2025-04-18,97.92,Restaurant,Food
+2025-04-18,147.32,Pharmacy,Health
+2025-04-19,51.37,Concert,Entertainment
+2025-04-19,38.07,Subway,Transport
+2025-04-20,69.79,Concert,Entertainment
+2025-04-20,51.05,Coffee Shop,Food
+2025-04-20,35.93,Amazon,Shopping
+2025-04-20,32.71,Coffee Shop,Food
+2025-04-20,42.98,Grocery Store,Food
+2025-04-20,83.43,Clothing Store,Shopping
+2025-04-20,47.44,Grocery Store,Food
+2025-04-20,105.19,Doctor,Health
+2025-04-21,55.79,Coffee Shop,Food
+2025-04-21,56.55,Subway,Transport
+2025-04-21,70.5,Pharmacy,Health
+2025-04-22,121.73,Spotify,Entertainment
+2025-04-23,13.69,Movie Theater,Entertainment
+2025-04-25,210.31,Clothing Store,Shopping
+2025-04-25,11.05,Subway,Transport
+2025-04-26,40.82,Gym,Health
+2025-04-26,146.32,Gym,Health
+2025-04-26,153.76,Clothing Store,Shopping
+2025-04-26,170.03,Doctor,Health
+2025-04-26,61.72,Bookstore,Shopping
+2025-04-26,58.27,Bus Fare,Transport
+2025-04-26,78.54,Netflix,Entertainment
+2025-04-26,49.81,Restaurant,Food
+2025-04-26,194.12,Clothing Store,Shopping
+2025-04-26,28.64,Gas Station,Transport
+2025-04-27,10.35,Subway,Transport
+2025-04-27,156.95,Bookstore,Shopping
+2025-04-27,116.22,Pharmacy,Health
+2025-04-27,75.39,Restaurant,Food
+2025-04-27,266.14,Bookstore,Shopping
+2025-04-27,106.38,Concert,Entertainment
+2025-04-27,185.61,Pharmacy,Health
+2025-04-27,113.17,Movie Theater,Entertainment
+2025-04-27,39.77,Gym,Health
+2025-04-28,182.95,Electronics,Shopping
+2025-04-28,146.56,Bookstore,Shopping
+2025-04-28,11.33,Train Ticket,Transport
+2025-04-29,15.23,Grocery Store,Food
+2025-04-29,117.3,Netflix,Entertainment
+2025-04-30,102.48,Spotify,Entertainment
+2025-04-30,165.91,Clothing Store,Shopping
+2025-04-30,77.1,Concert,Entertainment
+2025-04-30,178.44,Electronics,Shopping
+2025-04-30,46.99,Gas Station,Transport
+2025-05-01,155.96,Gym,Health
+2025-05-01,13.72,Gas Station,Transport
+2025-05-01,4322.11,Employer Inc,Income
+2025-05-01,139.49,Movie Theater,Entertainment
+2025-05-01,120.02,Movie Theater,Entertainment
+2025-05-01,56.9,Spotify,Entertainment
+2025-05-02,3.87,Bus Fare,Transport
+2025-05-02,12.21,Gas Station,Transport
+2025-05-02,56.66,Movie Theater,Entertainment
+2025-05-02,53.61,Bus Fare,Transport
+2025-05-02,61.48,Netflix,Entertainment
+2025-05-02,88.04,Fast Food,Food
+2025-05-02,25.24,Train Ticket,Transport
+2025-05-02,1244.5,Landlord LLC,Bills
+2025-05-03,646.55,Pharmacy,Health
+2025-05-03,85.66,Fast Food,Food
+2025-05-03,47.13,Doctor,Health
+2025-05-04,46.56,Movie Theater,Entertainment
+2025-05-04,59.93,Gas Station,Transport
+2025-05-04,103.68,Clothing Store,Shopping
+2025-05-04,58.3,Netflix,Entertainment
+2025-05-04,232.99,Clothing Store,Shopping
+2025-05-04,87.92,Pharmacy,Health
+2025-05-05,112.62,City Utilities,Bills
+2025-05-05,214.83,Clothing Store,Shopping
+2025-05-05,93.15,Movie Theater,Entertainment
+2025-05-06,2.74,Gas Station,Transport
+2025-05-06,44.14,Subway,Transport
+2025-05-07,163.59,Doctor,Health
+2025-05-07,41.0,Restaurant,Food
+2025-05-07,26.64,Gas Station,Transport
+2025-05-08,68.43,Movie Theater,Entertainment
+2025-05-08,73.28,Grocery Store,Food
+2025-05-08,58.67,Subway,Transport
+2025-05-08,86.96,Concert,Entertainment
+2025-05-08,91.7,Pharmacy,Health
+2025-05-08,96.34,Amazon,Shopping
+2025-05-08,248.62,Electronics,Shopping
+2025-05-08,58.97,Supermarket,Food
+2025-05-08,78.65,Movie Theater,Entertainment
+2025-05-08,47.56,Uber,Transport
+2025-05-08,22.31,Gas Station,Transport
+2025-05-09,94.03,Restaurant,Food
+2025-05-09,23.01,Uber,Transport
+2025-05-09,265.77,Amazon,Shopping
+2025-05-09,853.46,Coffee Shop,Food
+2025-05-09,166.35,Bookstore,Shopping
+2025-05-09,103.07,Doctor,Health
+2025-05-09,34.75,Restaurant,Food
+2025-05-09,80.44,Movie Theater,Entertainment
+2025-05-10,16.72,Gym,Health
+2025-05-11,49.51,Uber,Transport
+2025-05-11,47.71,Restaurant,Food
+2025-05-11,48.03,Uber,Transport
+2025-05-11,8.49,Uber,Transport
+2025-05-11,82.13,Doctor,Health
+2025-05-12,256.83,Amazon,Shopping
+2025-05-12,54.0,Gas Station,Transport
+2025-05-13,44.48,Movie Theater,Entertainment
+2025-05-13,100.77,Clothing Store,Shopping
+2025-05-13,97.37,Restaurant,Food
+2025-05-13,44.78,Uber,Transport
+2025-05-13,38.51,Gas Station,Transport
+2025-05-14,8.78,Subway,Transport
+2025-05-14,12.51,Bus Fare,Transport
+2025-05-14,75.44,Spotify,Entertainment
+2025-05-14,119.55,Doctor,Health
+2025-05-14,182.77,Doctor,Health
+2025-05-14,23.79,Supermarket,Food
+2025-05-14,54.7,Supermarket,Food
+2025-05-14,58.58,Subway,Transport
+2025-05-14,4.39,Gas Station,Transport
+2025-05-15,15.99,Netflix,Entertainment
+2025-05-15,53.18,Amazon,Shopping
+2025-05-15,43.11,Gym,Health
+2025-05-16,47.32,Grocery Store,Food
+2025-05-16,44.57,Coffee Shop,Food
+2025-05-16,24.22,Fast Food,Food
+2025-05-17,661.25,Gym,Health
+2025-05-17,46.86,Train Ticket,Transport
+2025-05-17,100.39,Amazon,Shopping
+2025-05-17,70.71,Spotify,Entertainment
+2025-05-18,1284.97,Electronics,Shopping
+2025-05-19,195.37,Gym,Health
+2025-05-19,33.4,Bus Fare,Transport
+2025-05-20,61.7,Bookstore,Shopping
+2025-05-20,59.21,Concert,Entertainment
+2025-05-20,43.39,Grocery Store,Food
+2025-05-20,76.37,Doctor,Health
+2025-05-20,28.8,Gas Station,Transport
+2025-05-20,150.35,Pharmacy,Health
+2025-05-21,56.67,Netflix,Entertainment
+2025-05-21,9.11,Train Ticket,Transport
+2025-05-21,52.5,Amazon,Shopping
+2025-05-21,1812.15,Gym,Health
+2025-05-21,56.97,Netflix,Entertainment
+2025-05-21,15.51,Bus Fare,Transport
+2025-05-21,19.03,Supermarket,Food
+2025-05-22,39.0,Supermarket,Food
+2025-05-22,54.53,Train Ticket,Transport
+2025-05-23,58.65,Doctor,Health
+2025-05-23,30.49,Bookstore,Shopping
+2025-05-24,17.6,Uber,Transport
+2025-05-24,35.78,Movie Theater,Entertainment
+2025-05-24,166.36,Amazon,Shopping
+2025-05-25,165.78,Doctor,Health
+2025-05-25,112.47,Amazon,Shopping
+2025-05-25,144.76,Pharmacy,Health
+2025-05-25,137.18,Movie Theater,Entertainment
+2025-05-25,166.24,Amazon,Shopping
+2025-05-25,296.51,Bookstore,Shopping
+2025-05-25,57.03,Bus Fare,Transport
+2025-05-25,249.15,Bookstore,Shopping
+2025-05-25,28.09,Supermarket,Food
+2025-05-25,24.18,Fast Food,Food
+2025-05-25,90.52,Coffee Shop,Food
+2025-05-26,129.62,Netflix,Entertainment
+2025-05-26,6.81,Supermarket,Food
+2025-05-26,20.65,Supermarket,Food
+2025-05-26,129.88,Concert,Entertainment
+2025-05-27,126.71,Pharmacy,Health
+2025-05-27,58.68,Doctor,Health
+2025-05-27,31.84,Gas Station,Transport
+2025-05-27,149.51,Gym,Health
+2025-05-27,9.37,Restaurant,Food
+2025-05-28,40.68,Netflix,Entertainment
+2025-05-28,82.87,Bookstore,Shopping
+2025-05-28,59.32,Fast Food,Food
+2025-05-28,55.76,Netflix,Entertainment
+2025-05-28,173.24,Amazon,Shopping
+2025-05-29,48.27,Restaurant,Food
+2025-05-29,23.2,Netflix,Entertainment
+2025-05-29,47.24,Uber,Transport
+2025-05-29,250.19,Bookstore,Shopping
+2025-05-30,155.08,Pharmacy,Health
+2025-05-30,71.14,Restaurant,Food
+2025-05-30,146.99,Electronics,Shopping
+2025-05-31,23.99,Supermarket,Food
+2025-05-31,182.37,Doctor,Health
+2025-05-31,17.48,Train Ticket,Transport
+2025-05-31,2.92,Gas Station,Transport
+2025-05-31,157.43,Doctor,Health
+2025-05-31,60.11,Netflix,Entertainment
+2025-05-31,47.43,Restaurant,Food
+2025-05-31,33.26,Restaurant,Food
+2025-05-31,172.47,Doctor,Health
+2025-05-31,73.99,Electronics,Shopping
+2025-06-01,4624.32,Employer Inc,Income
+2025-06-02,1375.61,Landlord LLC,Bills
+2025-06-02,160.51,Amazon,Shopping
+2025-06-02,82.38,Spotify,Entertainment
+2025-06-02,108.29,Spotify,Entertainment
+2025-06-03,38.55,Restaurant,Food
+2025-06-03,154.76,Gym,Health
+2025-06-03,59.03,Pharmacy,Health
+2025-06-03,87.48,Restaurant,Food
+2025-06-03,24.25,Gas Station,Transport
+2025-06-03,149.85,Electronics,Shopping
+2025-06-03,65.13,Restaurant,Food
+2025-06-03,243.97,Bookstore,Shopping
+2025-06-04,15.87,Pharmacy,Health
+2025-06-04,87.55,Supermarket,Food
+2025-06-05,171.22,City Utilities,Bills
+2025-06-06,111.0,Netflix,Entertainment
+2025-06-06,63.02,Netflix,Entertainment
+2025-06-08,514.37,Gas Station,Transport
+2025-06-08,35.4,Bus Fare,Transport
+2025-06-08,264.58,Bookstore,Shopping
+2025-06-08,38.44,Coffee Shop,Food
+2025-06-08,281.86,Electronics,Shopping
+2025-06-08,26.84,Netflix,Entertainment
+2025-06-08,104.81,Movie Theater,Entertainment
+2025-06-08,112.21,Gym,Health
+2025-06-08,143.29,Doctor,Health
+2025-06-08,295.37,Clothing Store,Shopping
+2025-06-09,41.25,Spotify,Entertainment
+2025-06-09,109.65,Netflix,Entertainment
+2025-06-09,109.62,Spotify,Entertainment
+2025-06-10,122.9,Netflix,Entertainment
+2025-06-10,278.82,Bookstore,Shopping
+2025-06-10,225.52,Electronics,Shopping
+2025-06-10,125.71,Concert,Entertainment
+2025-06-11,34.02,Train Ticket,Transport
+2025-06-11,101.49,Netflix,Entertainment
+2025-06-11,77.87,Pharmacy,Health
+2025-06-11,7.06,Train Ticket,Transport
+2025-06-12,60.1,Bookstore,Shopping
+2025-06-12,267.19,Bookstore,Shopping
+2025-06-12,82.25,Grocery Store,Food
+2025-06-12,12.5,Fast Food,Food
+2025-06-15,58.89,Train Ticket,Transport
+2025-06-15,75.35,Supermarket,Food
+2025-06-15,149.16,Gym,Health
+2025-06-15,15.99,Netflix,Entertainment
+2025-06-16,22.14,Spotify,Entertainment
+2025-06-16,14.67,Grocery Store,Food
+2025-06-16,61.18,Gym,Health
+2025-06-16,270.5,Bookstore,Shopping
+2025-06-16,90.53,Gym,Health
+2025-06-16,166.72,Doctor,Health
+2025-06-17,115.38,Bookstore,Shopping
+2025-06-17,39.35,Coffee Shop,Food
+2025-06-18,53.18,Bookstore,Shopping
+2025-06-20,53.0,Bus Fare,Transport
+2025-06-20,25.83,Bookstore,Shopping
+2025-06-20,164.02,Gym,Health
+2025-06-20,14.81,Uber,Transport
+2025-06-20,32.28,Bookstore,Shopping
+2025-06-20,7.8,Uber,Transport
+2025-06-20,161.29,Gym,Health
+2025-06-21,64.6,Spotify,Entertainment
+2025-06-24,129.02,Gym,Health
+2025-06-24,167.95,Doctor,Health
+2025-06-24,155.98,Pharmacy,Health
+2025-06-26,263.84,Amazon,Shopping
+2025-06-26,74.71,Electronics,Shopping
+2025-06-26,45.76,Movie Theater,Entertainment
+2025-06-26,207.51,Electronics,Shopping
+2025-06-27,21.41,Subway,Transport
+2025-06-27,138.17,Bookstore,Shopping
+2025-06-27,36.75,Pharmacy,Health
+2025-06-27,48.1,Restaurant,Food
+2025-06-27,42.88,Bus Fare,Transport
+2025-06-27,24.36,Train Ticket,Transport
+2025-06-27,157.0,Doctor,Health
+2025-06-28,45.71,Gym,Health
+2025-06-28,103.86,Doctor,Health
+2025-06-28,85.68,Gym,Health
+2025-06-28,82.77,Movie Theater,Entertainment
+2025-06-29,74.99,Netflix,Entertainment
+2025-06-30,41.91,Uber,Transport
+2025-07-01,26.31,Restaurant,Food
+2025-07-01,165.73,Clothing Store,Shopping
+2025-07-01,60.0,Grocery Store,Food
+2025-07-01,2.25,Bus Fare,Transport
+2025-07-01,40.5,Concert,Entertainment
+2025-07-01,22.15,Amazon,Shopping
+2025-07-01,38.22,Coffee Shop,Food
+2025-07-01,69.91,Fast Food,Food
+2025-07-01,4380.9,Employer Inc,Income
+2025-07-01,112.93,Amazon,Shopping
+2025-07-02,1379.22,Landlord LLC,Bills
+2025-07-03,95.12,Movie Theater,Entertainment
+2025-07-03,277.85,Electronics,Shopping
+2025-07-03,53.48,Subway,Transport
+2025-07-04,83.77,Concert,Entertainment
+2025-07-04,23.92,Supermarket,Food
+2025-07-04,104.45,Doctor,Health
+2025-07-04,52.23,Supermarket,Food
+2025-07-04,66.83,Bookstore,Shopping
+2025-07-04,11.42,Coffee Shop,Food
+2025-07-05,58.27,Subway,Transport
+2025-07-05,3.67,Subway,Transport
+2025-07-05,110.58,Pharmacy,Health
+2025-07-05,252.69,Clothing Store,Shopping
+2025-07-05,10.86,Supermarket,Food
+2025-07-05,47.23,Bus Fare,Transport
+2025-07-05,84.04,Concert,Entertainment
+2025-07-05,129.49,City Utilities,Bills
+2025-07-05,21.35,Clothing Store,Shopping
+2025-07-06,136.07,Gym,Health
+2025-07-06,176.16,Doctor,Health
+2025-07-07,37.08,Supermarket,Food
+2025-07-07,4.94,Uber,Transport
+2025-07-07,280.47,Bookstore,Shopping
+2025-07-08,834.54,Fast Food,Food
+2025-07-08,24.85,Gym,Health
+2025-07-08,38.57,Pharmacy,Health
+2025-07-08,229.18,Clothing Store,Shopping
+2025-07-08,51.33,Concert,Entertainment
+2025-07-09,246.23,Bookstore,Shopping
+2025-07-09,69.57,Movie Theater,Entertainment
+2025-07-09,54.21,Amazon,Shopping
+2025-07-09,50.95,Bus Fare,Transport
+2025-07-09,2.37,Uber,Transport
+2025-07-09,55.3,Fast Food,Food
+2025-07-09,23.29,Subway,Transport
+2025-07-10,165.63,Pharmacy,Health
+2025-07-10,71.66,Netflix,Entertainment
+2025-07-11,113.94,Netflix,Entertainment
+2025-07-11,90.91,Movie Theater,Entertainment
+2025-07-11,46.62,Movie Theater,Entertainment
+2025-07-11,70.9,Movie Theater,Entertainment
+2025-07-11,87.2,Fast Food,Food
+2025-07-12,160.0,Pharmacy,Health
+2025-07-12,26.9,Subway,Transport
+2025-07-12,251.32,Bookstore,Shopping
+2025-07-12,49.85,Gym,Health
+2025-07-12,93.63,Clothing Store,Shopping
+2025-07-13,87.36,Doctor,Health
+2025-07-13,96.13,Coffee Shop,Food
+2025-07-13,132.09,Doctor,Health
+2025-07-13,30.94,Uber,Transport
+2025-07-13,193.72,Gym,Health
+2025-07-14,24.06,Electronics,Shopping
+2025-07-14,84.47,Concert,Entertainment
+2025-07-14,166.54,Amazon,Shopping
+2025-07-14,157.73,Clothing Store,Shopping
+2025-07-14,23.65,Uber,Transport
+2025-07-14,106.3,Concert,Entertainment
+2025-07-15,110.01,Netflix,Entertainment
+2025-07-15,41.69,Uber,Transport
+2025-07-15,15.99,Netflix,Entertainment
+2025-07-16,58.97,Bookstore,Shopping
+2025-07-16,80.03,Gym,Health
+2025-07-16,48.47,Uber,Transport
+2025-07-16,11.93,Supermarket,Food
+2025-07-17,28.21,Spotify,Entertainment
+2025-07-17,62.51,Netflix,Entertainment
+2025-07-17,148.48,Concert,Entertainment
+2025-07-18,61.84,Coffee Shop,Food
+2025-07-19,58.19,Spotify,Entertainment
+2025-07-19,91.35,Spotify,Entertainment
+2025-07-20,136.25,Pharmacy,Health
+2025-07-21,275.79,Bookstore,Shopping
+2025-07-21,20.77,Train Ticket,Transport
+2025-07-22,41.64,Train Ticket,Transport
+2025-07-22,169.42,Bookstore,Shopping
+2025-07-23,23.87,Fast Food,Food
+2025-07-23,52.74,Subway,Transport
+2025-07-23,65.19,Grocery Store,Food
+2025-07-23,32.81,Gas Station,Transport
+2025-07-23,4.59,Train Ticket,Transport
+2025-07-24,49.85,Spotify,Entertainment
+2025-07-24,122.86,Bookstore,Shopping
+2025-07-24,24.12,Pharmacy,Health
+2025-07-24,46.22,Gas Station,Transport
+2025-07-24,33.37,Spotify,Entertainment
+2025-07-24,116.03,Concert,Entertainment
+2025-07-25,25.25,Gas Station,Transport
+2025-07-25,44.41,Gym,Health
+2025-07-25,5.49,Gas Station,Transport
+2025-07-25,292.99,Bookstore,Shopping
+2025-07-27,58.59,Gas Station,Transport
+2025-07-27,57.85,Fast Food,Food
+2025-07-28,9.91,Subway,Transport
+2025-07-28,168.64,Pharmacy,Health
+2025-07-28,196.96,Doctor,Health
+2025-07-28,295.63,Clothing Store,Shopping
+2025-07-28,76.48,Concert,Entertainment
+2025-07-28,18.83,Supermarket,Food
+2025-07-28,144.13,Movie Theater,Entertainment
+2025-07-28,37.08,Doctor,Health
+2025-07-28,122.93,Pharmacy,Health
+2025-07-28,52.9,Fast Food,Food
+2025-07-29,25.61,Grocery Store,Food
+2025-07-29,69.22,Amazon,Shopping
+2025-07-29,20.49,Gas Station,Transport
+2025-07-29,82.65,Coffee Shop,Food
+2025-07-30,231.66,Clothing Store,Shopping
+2025-07-30,96.37,Concert,Entertainment
+2025-07-30,47.95,Spotify,Entertainment
+2025-07-30,83.38,Gym,Health
+2025-07-30,551.99,Bookstore,Shopping
+2025-07-30,128.05,Amazon,Shopping
+2025-07-30,265.98,Amazon,Shopping
+2025-07-30,229.39,Electronics,Shopping
+2025-07-30,55.08,Train Ticket,Transport
+2025-07-30,282.31,Amazon,Shopping
+2025-07-31,159.45,Amazon,Shopping
+2025-07-31,146.26,Gym,Health
+2025-07-31,27.49,Subway,Transport
+2025-07-31,108.11,Movie Theater,Entertainment
+2025-07-31,58.37,Grocery Store,Food
+2025-07-31,102.42,Doctor,Health
+2025-07-31,55.31,Netflix,Entertainment
+2025-07-31,81.17,Pharmacy,Health
+2025-07-31,72.17,Bookstore,Shopping
+2025-07-31,55.29,Supermarket,Food
+2025-07-31,288.96,Electronics,Shopping
+2025-07-31,161.41,Gym,Health
+2025-07-31,258.97,Clothing Store,Shopping
+2025-07-31,37.9,Netflix,Entertainment
+2025-07-31,15.15,Subway,Transport
+2025-08-01,52.16,Pharmacy,Health
+2025-08-01,4505.55,Employer Inc,Income
+2025-08-02,91.54,Restaurant,Food
+2025-08-02,1329.06,Landlord LLC,Bills
+2025-08-02,21.8,Gas Station,Transport
+2025-08-02,48.39,Grocery Store,Food
+2025-08-02,140.49,Doctor,Health
+2025-08-03,118.66,Netflix,Entertainment
+2025-08-03,65.62,Pharmacy,Health
+2025-08-04,106.64,Spotify,Entertainment
+2025-08-04,67.94,Bookstore,Shopping
+2025-08-04,42.09,Gym,Health
+2025-08-05,34.09,Pharmacy,Health
+2025-08-05,43.32,Amazon,Shopping
+2025-08-05,32.75,Spotify,Entertainment
+2025-08-05,179.31,City Utilities,Bills
+2025-08-05,180.36,Bookstore,Shopping
+2025-08-05,18.18,Uber,Transport
+2025-08-05,35.4,Spotify,Entertainment
+2025-08-07,25.57,Concert,Entertainment
+2025-08-07,292.3,Amazon,Shopping
+2025-08-07,55.31,Gas Station,Transport
+2025-08-08,23.55,Gas Station,Transport
+2025-08-08,29.2,Amazon,Shopping
+2025-08-08,193.18,Doctor,Health
+2025-08-08,5.96,Train Ticket,Transport
+2025-08-08,124.04,Clothing Store,Shopping
+2025-08-08,57.83,Coffee Shop,Food
+2025-08-08,82.47,Movie Theater,Entertainment
+2025-08-08,88.19,Doctor,Health
+2025-08-09,42.31,Gas Station,Transport
+2025-08-09,126.39,Movie Theater,Entertainment
+2025-08-09,18.2,Coffee Shop,Food
+2025-08-09,21.98,Subway,Transport
+2025-08-09,148.24,Bookstore,Shopping
+2025-08-09,28.98,Restaurant,Food
+2025-08-09,15.57,Movie Theater,Entertainment
+2025-08-09,84.06,Spotify,Entertainment
+2025-08-10,29.56,Subway,Transport
+2025-08-10,8.78,Bus Fare,Transport
+2025-08-10,145.05,Spotify,Entertainment
+2025-08-10,2.83,Uber,Transport
+2025-08-11,83.28,Concert,Entertainment
+2025-08-11,87.27,Fast Food,Food
+2025-08-11,59.34,Doctor,Health
+2025-08-12,287.88,Bookstore,Shopping
+2025-08-12,78.55,Netflix,Entertainment
+2025-08-12,163.99,Clothing Store,Shopping
+2025-08-12,36.6,Fast Food,Food
+2025-08-12,189.57,Doctor,Health
+2025-08-12,25.24,Gas Station,Transport
+2025-08-12,127.74,Amazon,Shopping
+2025-08-12,98.52,Coffee Shop,Food
+2025-08-12,35.49,Amazon,Shopping
+2025-08-13,1041.65,Grocery Store,Food
+2025-08-13,47.88,Gas Station,Transport
+2025-08-13,74.79,Doctor,Health
+2025-08-13,20.39,Supermarket,Food
+2025-08-13,31.5,Train Ticket,Transport
+2025-08-13,89.18,Netflix,Entertainment
+2025-08-13,44.65,Bookstore,Shopping
+2025-08-14,190.92,Clothing Store,Shopping
+2025-08-14,136.18,Clothing Store,Shopping
+2025-08-14,32.89,Uber,Transport
+2025-08-15,20.22,Train Ticket,Transport
+2025-08-15,235.19,Bookstore,Shopping
+2025-08-15,25.01,Gym,Health
+2025-08-15,15.99,Netflix,Entertainment
+2025-08-15,59.84,Train Ticket,Transport
+2025-08-15,171.69,Pharmacy,Health
+2025-08-16,90.85,Spotify,Entertainment
+2025-08-16,144.25,Netflix,Entertainment
+2025-08-17,699.81,Doctor,Health
+2025-08-17,18.42,Bus Fare,Transport
+2025-08-17,108.22,Pharmacy,Health
+2025-08-17,79.8,Spotify,Entertainment
+2025-08-18,109.61,Amazon,Shopping
+2025-08-18,215.89,Clothing Store,Shopping
+2025-08-18,26.01,Concert,Entertainment
+2025-08-18,101.06,Bookstore,Shopping
+2025-08-19,73.53,Restaurant,Food
+2025-08-19,289.55,Clothing Store,Shopping
+2025-08-19,118.07,Gym,Health
+2025-08-19,126.61,Doctor,Health
+2025-08-19,58.1,Coffee Shop,Food
+2025-08-20,255.65,Electronics,Shopping
+2025-08-20,145.09,Clothing Store,Shopping
+2025-08-21,64.38,Netflix,Entertainment
+2025-08-22,86.93,Clothing Store,Shopping
+2025-08-22,31.93,Uber,Transport
+2025-08-22,163.55,Bookstore,Shopping
+2025-08-22,8.04,Bus Fare,Transport
+2025-08-22,15.43,Concert,Entertainment
+2025-08-22,26.01,Coffee Shop,Food
+2025-08-22,1366.1,Spotify,Entertainment
+2025-08-23,67.74,Gym,Health
+2025-08-23,117.38,Spotify,Entertainment
+2025-08-23,46.75,Gas Station,Transport
+2025-08-23,55.85,Grocery Store,Food
+2025-08-23,78.83,Coffee Shop,Food
+2025-08-23,39.22,Supermarket,Food
+2025-08-23,32.68,Amazon,Shopping
+2025-08-23,41.25,Grocery Store,Food
+2025-08-23,118.39,Doctor,Health
+2025-08-24,120.28,Netflix,Entertainment
+2025-08-24,258.56,Electronics,Shopping
+2025-08-24,33.35,Supermarket,Food
+2025-08-25,146.91,Netflix,Entertainment
+2025-08-25,123.91,Doctor,Health
+2025-08-25,4.39,Bus Fare,Transport
+2025-08-25,49.82,Train Ticket,Transport
+2025-08-25,252.97,Amazon,Shopping
+2025-08-25,14.51,Fast Food,Food
+2025-08-26,26.29,Grocery Store,Food
+2025-08-26,26.97,Pharmacy,Health
+2025-08-26,78.81,Movie Theater,Entertainment
+2025-08-26,33.98,Netflix,Entertainment
+2025-08-26,64.21,Concert,Entertainment
+2025-08-26,31.0,Uber,Transport
+2025-08-26,30.96,Restaurant,Food
+2025-08-26,46.44,Netflix,Entertainment
+2025-08-26,130.81,Amazon,Shopping
+2025-08-27,29.81,Coffee Shop,Food
+2025-08-27,19.98,Doctor,Health
+2025-08-27,30.64,Netflix,Entertainment
+2025-08-27,54.8,Doctor,Health
+2025-08-27,34.34,Coffee Shop,Food
+2025-08-27,88.86,Electronics,Shopping
+2025-08-27,265.97,Electronics,Shopping
+2025-08-27,46.52,Supermarket,Food
+2025-08-27,53.6,Train Ticket,Transport
+2025-08-28,121.99,Pharmacy,Health
+2025-08-28,51.97,Subway,Transport
+2025-08-28,105.7,Gym,Health
+2025-08-28,222.03,Electronics,Shopping
+2025-08-28,89.26,Netflix,Entertainment
+2025-08-28,1682.78,Electronics,Shopping
+2025-08-28,48.8,Concert,Entertainment
+2025-08-28,45.53,Concert,Entertainment
+2025-08-29,29.51,Doctor,Health
+2025-08-29,20.71,Uber,Transport
+2025-08-29,949.21,Doctor,Health
+2025-08-30,256.81,Bookstore,Shopping
+2025-08-30,283.1,Bookstore,Shopping
+2025-08-31,53.45,Grocery Store,Food
+2025-09-01,28.47,Bookstore,Shopping
+2025-09-01,149.03,Bookstore,Shopping
+2025-09-01,194.15,Pharmacy,Health
+2025-09-01,290.67,Bookstore,Shopping
+2025-09-01,57.54,Doctor,Health
+2025-09-01,54.27,Bus Fare,Transport
+2025-09-01,4114.41,Employer Inc,Income
+2025-09-01,127.53,Spotify,Entertainment
+2025-09-01,71.36,Restaurant,Food
+2025-09-02,1396.41,Landlord LLC,Bills
+2025-09-03,34.41,Bus Fare,Transport
+2025-09-03,1526.47,Bookstore,Shopping
+2025-09-03,17.81,Gas Station,Transport
+2025-09-03,107.46,Pharmacy,Health
+2025-09-05,187.77,City Utilities,Bills
+2025-09-05,28.74,Subway,Transport
+2025-09-05,68.02,Restaurant,Food
+2025-09-06,10.12,Movie Theater,Entertainment
+2025-09-06,34.3,Uber,Transport
+2025-09-06,90.22,Doctor,Health
+2025-09-06,48.53,Gym,Health
+2025-09-06,78.68,Spotify,Entertainment
+2025-09-06,182.19,Gym,Health
+2025-09-06,52.92,Subway,Transport
+2025-09-07,253.26,Bookstore,Shopping
+2025-09-07,5.49,Supermarket,Food
+2025-09-07,196.77,Clothing Store,Shopping
+2025-09-07,16.47,Gas Station,Transport
+2025-09-07,34.21,Uber,Transport
+2025-09-07,133.56,Doctor,Health
+2025-09-07,145.28,Netflix,Entertainment
+2025-09-07,96.13,Netflix,Entertainment
+2025-09-08,29.81,Gas Station,Transport
+2025-09-08,15.48,Fast Food,Food
+2025-09-08,54.06,Coffee Shop,Food
+2025-09-08,28.69,Bus Fare,Transport
+2025-09-08,15.73,Uber,Transport
+2025-09-10,110.23,Pharmacy,Health
+2025-09-10,267.22,Clothing Store,Shopping
+2025-09-10,166.74,Bookstore,Shopping
+2025-09-10,51.93,Train Ticket,Transport
+2025-09-11,245.32,Clothing Store,Shopping
+2025-09-12,94.05,Concert,Entertainment
+2025-09-12,61.09,Supermarket,Food
+2025-09-12,70.46,Doctor,Health
+2025-09-12,113.54,Spotify,Entertainment
+2025-09-12,124.09,Pharmacy,Health
+2025-09-13,189.43,Amazon,Shopping
+2025-09-14,28.46,Subway,Transport
+2025-09-14,92.79,Gym,Health
+2025-09-14,26.59,Train Ticket,Transport
+2025-09-15,86.76,Grocery Store,Food
+2025-09-15,1999.14,Concert,Entertainment
+2025-09-15,28.01,Movie Theater,Entertainment
+2025-09-15,1258.6,Gas Station,Transport
+2025-09-15,15.99,Netflix,Entertainment
+2025-09-16,31.64,Restaurant,Food
+2025-09-16,39.92,Fast Food,Food
+2025-09-16,107.31,Netflix,Entertainment
+2025-09-16,133.91,Doctor,Health
+2025-09-16,43.01,Spotify,Entertainment
+2025-09-16,89.21,Spotify,Entertainment
+2025-09-16,83.88,Bookstore,Shopping
+2025-09-16,14.68,Train Ticket,Transport
+2025-09-18,78.01,Supermarket,Food
+2025-09-18,155.52,Doctor,Health
+2025-09-18,15.33,Grocery Store,Food
+2025-09-19,48.46,Pharmacy,Health
+2025-09-20,237.34,Bookstore,Shopping
+2025-09-20,90.07,Netflix,Entertainment
+2025-09-21,79.02,Netflix,Entertainment
+2025-09-21,86.69,Doctor,Health
+2025-09-21,97.59,Supermarket,Food
+2025-09-21,53.95,Uber,Transport
+2025-09-21,107.01,Spotify,Entertainment
+2025-09-21,61.81,Grocery Store,Food
+2025-09-21,134.49,Doctor,Health
+2025-09-21,10.75,Movie Theater,Entertainment
+2025-09-22,20.43,Coffee Shop,Food
+2025-09-22,110.81,Pharmacy,Health
+2025-09-22,275.55,Electronics,Shopping
+2025-09-22,32.79,Supermarket,Food
+2025-09-23,36.28,Coffee Shop,Food
+2025-09-23,190.53,Pharmacy,Health
+2025-09-23,63.72,Coffee Shop,Food
+2025-09-23,65.72,Clothing Store,Shopping
+2025-09-23,43.28,Train Ticket,Transport
+2025-09-23,170.85,Doctor,Health
+2025-09-24,41.44,Supermarket,Food
+2025-09-24,98.05,Fast Food,Food
+2025-09-24,41.58,Spotify,Entertainment
+2025-09-24,63.03,Coffee Shop,Food
+2025-09-24,130.07,Netflix,Entertainment
+2025-09-24,37.2,Bus Fare,Transport
+2025-09-24,19.1,Uber,Transport
+2025-09-26,146.43,Gym,Health
+2025-09-26,34.66,Bus Fare,Transport
+2025-09-26,41.09,Movie Theater,Entertainment
+2025-09-28,49.48,Pharmacy,Health
+2025-09-29,124.13,Spotify,Entertainment
+2025-09-29,95.66,Spotify,Entertainment
+2025-09-29,43.25,Gas Station,Transport
+2025-09-29,280.53,Electronics,Shopping
+2025-09-30,199.82,Doctor,Health
+2025-09-30,180.7,Amazon,Shopping
+2025-09-30,10.36,Bus Fare,Transport
+2025-09-30,69.84,Electronics,Shopping
+2025-10-01,48.65,Uber,Transport
+2025-10-01,156.31,Gym,Health
+2025-10-01,87.64,Restaurant,Food
+2025-10-01,115.88,Spotify,Entertainment
+2025-10-01,42.67,Subway,Transport
+2025-10-01,245.94,Amazon,Shopping
+2025-10-01,4551.34,Employer Inc,Income
+2025-10-02,85.97,Supermarket,Food
+2025-10-02,1459.65,Landlord LLC,Bills
+2025-10-02,57.86,Bus Fare,Transport
+2025-10-02,6.53,Train Ticket,Transport
+2025-10-02,230.03,Electronics,Shopping
+2025-10-02,19.19,Netflix,Entertainment
+2025-10-02,20.14,Grocery Store,Food
+2025-10-03,125.08,Movie Theater,Entertainment
+2025-10-03,266.25,Electronics,Shopping
+2025-10-03,93.04,Gym,Health
+2025-10-03,236.11,Bookstore,Shopping
+2025-10-03,144.18,Concert,Entertainment
+2025-10-03,97.53,Concert,Entertainment
+2025-10-04,10.76,Coffee Shop,Food
+2025-10-04,131.4,Spotify,Entertainment
+2025-10-04,72.62,Amazon,Shopping
+2025-10-05,25.34,Restaurant,Food
+2025-10-05,58.64,Clothing Store,Shopping
+2025-10-05,139.04,Spotify,Entertainment
+2025-10-05,76.83,Grocery Store,Food
+2025-10-05,140.37,Pharmacy,Health
+2025-10-05,55.38,Train Ticket,Transport
+2025-10-05,250.11,Clothing Store,Shopping
+2025-10-05,65.86,Clothing Store,Shopping
+2025-10-05,143.01,City Utilities,Bills
+2025-10-05,17.91,Gym,Health
+2025-10-06,276.01,Electronics,Shopping
+2025-10-06,26.64,Coffee Shop,Food
+2025-10-06,156.61,Pharmacy,Health
+2025-10-06,139.88,Amazon,Shopping
+2025-10-06,80.96,Restaurant,Food
+2025-10-06,61.03,Amazon,Shopping
+2025-10-07,80.39,Amazon,Shopping
+2025-10-07,21.93,Netflix,Entertainment
+2025-10-08,55.05,Train Ticket,Transport
+2025-10-09,177.03,Doctor,Health
+2025-10-09,97.19,Spotify,Entertainment
+2025-10-09,237.87,Electronics,Shopping
+2025-10-09,36.71,Movie Theater,Entertainment
+2025-10-09,42.22,Subway,Transport
+2025-10-09,9.57,Supermarket,Food
+2025-10-09,44.56,Amazon,Shopping
+2025-10-11,153.4,Bookstore,Shopping
+2025-10-11,35.98,Grocery Store,Food
+2025-10-11,279.42,Bookstore,Shopping
+2025-10-11,91.0,Pharmacy,Health
+2025-10-12,48.89,Uber,Transport
+2025-10-12,97.25,Concert,Entertainment
+2025-10-12,65.86,Electronics,Shopping
+2025-10-12,31.58,Doctor,Health
+2025-10-12,63.86,Concert,Entertainment
+2025-10-12,61.92,Doctor,Health
+2025-10-12,74.68,Fast Food,Food
+2025-10-13,157.71,Pharmacy,Health
+2025-10-13,68.43,Netflix,Entertainment
+2025-10-13,88.89,Grocery Store,Food
+2025-10-13,56.79,Gym,Health
+2025-10-13,27.16,Bus Fare,Transport
+2025-10-13,51.66,Bus Fare,Transport
+2025-10-13,185.7,Gym,Health
+2025-10-13,90.64,Gym,Health
+2025-10-14,143.36,Movie Theater,Entertainment
+2025-10-14,193.86,Gym,Health
+2025-10-14,181.25,Doctor,Health
+2025-10-14,8.29,Train Ticket,Transport
+2025-10-14,60.56,Doctor,Health
+2025-10-15,43.51,Doctor,Health
+2025-10-15,15.99,Netflix,Entertainment
+2025-10-15,65.56,Grocery Store,Food
+2025-10-16,48.66,Doctor,Health
+2025-10-16,82.04,Fast Food,Food
+2025-10-16,45.1,Clothing Store,Shopping
+2025-10-16,46.76,Concert,Entertainment
+2025-10-16,25.71,Pharmacy,Health
+2025-10-17,45.29,Uber,Transport
+2025-10-17,66.66,Electronics,Shopping
+2025-10-17,8.81,Bus Fare,Transport
+2025-10-17,65.55,Gym,Health
+2025-10-18,108.9,Movie Theater,Entertainment
+2025-10-18,133.98,Doctor,Health
+2025-10-18,36.4,Spotify,Entertainment
+2025-10-18,127.21,Gym,Health
+2025-10-19,214.96,Clothing Store,Shopping
+2025-10-19,61.3,Concert,Entertainment
+2025-10-19,5.84,Uber,Transport
+2025-10-19,44.26,Movie Theater,Entertainment
+2025-10-20,37.74,Subway,Transport
+2025-10-20,95.75,Coffee Shop,Food
+2025-10-20,95.78,Coffee Shop,Food
+2025-10-20,162.92,Pharmacy,Health
+2025-10-20,41.34,Subway,Transport
+2025-10-21,47.76,Fast Food,Food
+2025-10-21,185.18,Pharmacy,Health
+2025-10-21,23.92,Pharmacy,Health
+2025-10-22,5.9,Uber,Transport
+2025-10-22,34.27,Fast Food,Food
+2025-10-23,18.12,Gas Station,Transport
+2025-10-23,97.38,Restaurant,Food
+2025-10-23,29.64,Subway,Transport
+2025-10-23,76.87,Supermarket,Food
+2025-10-23,229.41,Electronics,Shopping
+2025-10-23,1890.83,Bus Fare,Transport
+2025-10-23,66.66,Bookstore,Shopping
+2025-10-23,40.03,Doctor,Health
+2025-10-23,137.54,Netflix,Entertainment
+2025-10-23,107.44,Gym,Health
+2025-10-23,70.91,Coffee Shop,Food
+2025-10-23,97.91,Coffee Shop,Food
+2025-10-23,37.41,Train Ticket,Transport
+2025-10-24,53.33,Pharmacy,Health
+2025-10-24,54.34,Clothing Store,Shopping
+2025-10-25,97.13,Coffee Shop,Food
+2025-10-25,155.06,Pharmacy,Health
+2025-10-26,68.62,Spotify,Entertainment
+2025-10-26,128.67,Doctor,Health
+2025-10-26,214.52,Electronics,Shopping
+2025-10-27,26.36,Coffee Shop,Food
+2025-10-27,93.3,Supermarket,Food
+2025-10-27,90.95,Supermarket,Food
+2025-10-28,296.87,Electronics,Shopping
+2025-10-28,72.2,Amazon,Shopping
+2025-10-29,66.46,Concert,Entertainment
+2025-10-29,23.5,Pharmacy,Health
+2025-10-29,130.93,Doctor,Health
+2025-10-29,59.27,Movie Theater,Entertainment
+2025-10-29,128.78,Pharmacy,Health
+2025-10-29,226.53,Clothing Store,Shopping
+2025-10-29,73.95,Concert,Entertainment
+2025-10-29,233.35,Clothing Store,Shopping
+2025-10-30,95.37,Restaurant,Food
+2025-10-30,164.72,Doctor,Health
+2025-10-30,32.2,Gym,Health
+2025-10-30,16.24,Gas Station,Transport
+2025-10-30,10.67,Grocery Store,Food
+2025-10-31,29.27,Gas Station,Transport
+2025-10-31,96.73,Bookstore,Shopping
+2025-11-01,160.41,Bookstore,Shopping
+2025-11-01,4888.09,Employer Inc,Income
+2025-11-01,78.69,Coffee Shop,Food
+2025-11-01,15.87,Bus Fare,Transport
+2025-11-01,17.74,Fast Food,Food
+2025-11-02,39.29,Concert,Entertainment
+2025-11-02,111.41,Pharmacy,Health
+2025-11-02,122.36,Doctor,Health
+2025-11-02,136.44,Electronics,Shopping
+2025-11-02,85.11,Fast Food,Food
+2025-11-02,1324.14,Landlord LLC,Bills
+2025-11-03,19.45,Gas Station,Transport
+2025-11-03,25.03,Uber,Transport
+2025-11-03,127.67,Spotify,Entertainment
+2025-11-03,1752.22,Bookstore,Shopping
+2025-11-03,15.7,Restaurant,Food
+2025-11-03,261.42,Bookstore,Shopping
+2025-11-03,172.63,Bookstore,Shopping
+2025-11-04,39.87,Train Ticket,Transport
+2025-11-04,212.58,Amazon,Shopping
+2025-11-04,10.91,Supermarket,Food
+2025-11-04,141.79,Doctor,Health
+2025-11-05,182.74,City Utilities,Bills
+2025-11-05,50.7,Movie Theater,Entertainment
+2025-11-05,15.84,Subway,Transport
+2025-11-05,142.69,Pharmacy,Health
+2025-11-06,94.36,Doctor,Health
+2025-11-06,47.67,Restaurant,Food
+2025-11-06,10.46,Netflix,Entertainment
+2025-11-06,52.15,Grocery Store,Food
+2025-11-06,271.03,Bookstore,Shopping
+2025-11-06,32.35,Bus Fare,Transport
+2025-11-06,70.6,Movie Theater,Entertainment
+2025-11-06,53.2,Grocery Store,Food
+2025-11-06,19.46,Spotify,Entertainment
+2025-11-06,27.74,Gas Station,Transport
+2025-11-06,65.58,Grocery Store,Food
+2025-11-07,46.29,Restaurant,Food
+2025-11-07,163.68,Doctor,Health
+2025-11-08,59.41,Concert,Entertainment
+2025-11-08,14.33,Coffee Shop,Food
+2025-11-08,9.94,Gas Station,Transport
+2025-11-08,1582.01,Gas Station,Transport
+2025-11-08,262.35,Amazon,Shopping
+2025-11-08,30.85,Supermarket,Food
+2025-11-08,90.47,Netflix,Entertainment
+2025-11-09,168.93,Pharmacy,Health
+2025-11-09,8.61,Train Ticket,Transport
+2025-11-09,210.48,Amazon,Shopping
+2025-11-09,210.73,Amazon,Shopping
+2025-11-10,65.97,Grocery Store,Food
+2025-11-10,81.02,Spotify,Entertainment
+2025-11-10,233.92,Bookstore,Shopping
+2025-11-10,164.31,Amazon,Shopping
+2025-11-10,195.53,Pharmacy,Health
+2025-11-10,176.53,Bookstore,Shopping
+2025-11-11,93.37,Supermarket,Food
+2025-11-11,87.31,Coffee Shop,Food
+2025-11-11,263.44,Bookstore,Shopping
+2025-11-11,84.18,Doctor,Health
+2025-11-12,88.84,Netflix,Entertainment
+2025-11-13,134.81,Pharmacy,Health
+2025-11-13,263.58,Amazon,Shopping
+2025-11-13,112.21,Gym,Health
+2025-11-13,80.94,Netflix,Entertainment
+2025-11-13,242.18,Amazon,Shopping
+2025-11-14,27.12,Bus Fare,Transport
+2025-11-14,25.63,Fast Food,Food
+2025-11-14,68.3,Netflix,Entertainment
+2025-11-14,61.58,Restaurant,Food
+2025-11-14,150.91,Bookstore,Shopping
+2025-11-14,18.79,Subway,Transport
+2025-11-14,130.81,Pharmacy,Health
+2025-11-15,15.99,Netflix,Entertainment
+2025-11-15,48.24,Fast Food,Food
+2025-11-15,1246.44,Grocery Store,Food
+2025-11-15,757.08,Bookstore,Shopping
+2025-11-15,110.5,Doctor,Health
+2025-11-15,72.44,Concert,Entertainment
+2025-11-16,90.64,Coffee Shop,Food
+2025-11-16,58.7,Gym,Health
+2025-11-16,54.57,Grocery Store,Food
+2025-11-16,53.13,Fast Food,Food
+2025-11-16,90.76,Fast Food,Food
+2025-11-17,119.53,Electronics,Shopping
+2025-11-17,65.69,Pharmacy,Health
+2025-11-17,47.32,Pharmacy,Health
+2025-11-17,268.99,Bookstore,Shopping
+2025-11-18,11.63,Movie Theater,Entertainment
+2025-11-18,73.57,Spotify,Entertainment
+2025-11-18,49.28,Uber,Transport
+2025-11-18,18.65,Movie Theater,Entertainment
+2025-11-19,58.27,Gas Station,Transport
+2025-11-19,83.1,Grocery Store,Food
+2025-11-19,56.69,Grocery Store,Food
+2025-11-19,170.69,Pharmacy,Health
+2025-11-19,136.91,Concert,Entertainment
+2025-11-19,7.42,Bus Fare,Transport
+2025-11-20,115.7,Spotify,Entertainment
+2025-11-21,37.26,Spotify,Entertainment
+2025-11-22,58.69,Clothing Store,Shopping
+2025-11-22,67.99,Concert,Entertainment
+2025-11-22,72.19,Grocery Store,Food
+2025-11-22,30.88,Concert,Entertainment
+2025-11-22,48.85,Netflix,Entertainment
+2025-11-23,68.76,Supermarket,Food
+2025-11-24,36.58,Spotify,Entertainment
+2025-11-25,11.65,Gas Station,Transport
+2025-11-25,148.01,Clothing Store,Shopping
+2025-11-26,54.91,Coffee Shop,Food
+2025-11-26,6.52,Train Ticket,Transport
+2025-11-26,3.28,Gas Station,Transport
+2025-11-26,7.4,Subway,Transport
+2025-11-26,14.37,Supermarket,Food
+2025-11-26,50.29,Subway,Transport
+2025-11-26,33.13,Bus Fare,Transport
+2025-11-26,81.1,Electronics,Shopping
+2025-11-26,76.4,Restaurant,Food
+2025-11-27,279.78,Bookstore,Shopping
+2025-11-27,52.82,Subway,Transport
+2025-11-29,36.63,Netflix,Entertainment
+2025-11-29,36.22,Concert,Entertainment
+2025-11-29,40.11,Supermarket,Food
+2025-11-29,11.5,Gas Station,Transport
+2025-11-29,175.01,Clothing Store,Shopping
+2025-11-30,94.45,Coffee Shop,Food
+2025-12-01,91.7,Netflix,Entertainment
+2025-12-01,4398.73,Employer Inc,Income
+2025-12-01,19.59,Uber,Transport
+2025-12-01,230.05,Clothing Store,Shopping
+2025-12-02,78.23,Grocery Store,Food
+2025-12-02,1418.88,Landlord LLC,Bills
+2025-12-02,42.29,Gas Station,Transport
+2025-12-03,291.05,Clothing Store,Shopping
+2025-12-04,60.41,Doctor,Health
+2025-12-05,8.95,Bus Fare,Transport
+2025-12-05,131.25,City Utilities,Bills
+2025-12-06,86.2,Pharmacy,Health
+2025-12-07,16.38,Gas Station,Transport
+2025-12-07,104.39,Concert,Entertainment
+2025-12-07,1509.95,Gym,Health
+2025-12-07,153.34,Bookstore,Shopping
+2025-12-07,80.66,Concert,Entertainment
+2025-12-07,13.63,Subway,Transport
+2025-12-07,27.52,Spotify,Entertainment
+2025-12-07,109.78,Clothing Store,Shopping
+2025-12-09,11.01,Train Ticket,Transport
+2025-12-09,266.67,Clothing Store,Shopping
+2025-12-09,142.75,Movie Theater,Entertainment
+2025-12-09,241.4,Amazon,Shopping
+2025-12-09,16.06,Concert,Entertainment
+2025-12-09,216.51,Bookstore,Shopping
+2025-12-09,5.48,Supermarket,Food
+2025-12-09,141.61,Concert,Entertainment
+2025-12-10,54.9,Netflix,Entertainment
+2025-12-10,78.49,Netflix,Entertainment
+2025-12-10,29.76,Grocery Store,Food
+2025-12-10,96.65,Movie Theater,Entertainment
+2025-12-10,27.28,Uber,Transport
+2025-12-10,153.26,Gym,Health
+2025-12-10,67.64,Fast Food,Food
+2025-12-10,28.92,Concert,Entertainment
+2025-12-11,50.29,Spotify,Entertainment
+2025-12-11,97.54,Gym,Health
+2025-12-11,16.45,Bus Fare,Transport
+2025-12-11,45.49,Electronics,Shopping
+2025-12-11,43.78,Uber,Transport
+2025-12-11,58.16,Grocery Store,Food
+2025-12-11,30.86,Pharmacy,Health
+2025-12-12,53.82,Electronics,Shopping
+2025-12-12,110.4,Electronics,Shopping
+2025-12-12,79.28,Fast Food,Food
+2025-12-12,30.6,Train Ticket,Transport
+2025-12-12,29.09,Netflix,Entertainment
+2025-12-12,149.69,Concert,Entertainment
+2025-12-13,53.29,Restaurant,Food
+2025-12-13,140.97,Netflix,Entertainment
+2025-12-13,100.62,Netflix,Entertainment
+2025-12-13,210.73,Amazon,Shopping
+2025-12-13,86.19,Fast Food,Food
+2025-12-13,140.69,Concert,Entertainment
+2025-12-14,102.77,Pharmacy,Health
+2025-12-14,166.74,Clothing Store,Shopping
+2025-12-14,55.93,Electronics,Shopping
+2025-12-15,15.99,Netflix,Entertainment
+2025-12-15,24.46,Concert,Entertainment
+2025-12-15,1604.32,Netflix,Entertainment
+2025-12-15,262.95,Electronics,Shopping
+2025-12-15,174.23,Doctor,Health
+2025-12-17,13.29,Restaurant,Food
+2025-12-17,55.19,Bus Fare,Transport
+2025-12-17,76.91,Doctor,Health
+2025-12-17,14.82,Bus Fare,Transport
+2025-12-17,12.9,Netflix,Entertainment
+2025-12-17,133.66,Doctor,Health
+2025-12-17,78.68,Bookstore,Shopping
+2025-12-17,81.1,Fast Food,Food
+2025-12-17,63.06,Gym,Health
+2025-12-17,27.62,Movie Theater,Entertainment
+2025-12-17,38.27,Bus Fare,Transport
+2025-12-18,19.21,Concert,Entertainment
+2025-12-18,217.62,Amazon,Shopping
+2025-12-18,119.95,Spotify,Entertainment
+2025-12-18,5.48,Bus Fare,Transport
+2025-12-19,25.75,Concert,Entertainment
+2025-12-19,92.86,Movie Theater,Entertainment
+2025-12-20,108.48,Movie Theater,Entertainment
+2025-12-20,27.01,Bus Fare,Transport
+2025-12-20,20.07,Subway,Transport
+2025-12-21,91.57,Fast Food,Food
+2025-12-22,92.32,Coffee Shop,Food
+2025-12-23,93.0,Movie Theater,Entertainment
+2025-12-23,23.49,Fast Food,Food
+2025-12-23,87.92,Gym,Health
+2025-12-23,40.89,Coffee Shop,Food
+2025-12-23,63.96,Doctor,Health
+2025-12-23,175.2,Pharmacy,Health
+2025-12-23,38.51,Uber,Transport
+2025-12-24,50.23,Netflix,Entertainment
+2025-12-24,261.39,Amazon,Shopping
+2025-12-24,193.79,Electronics,Shopping
+2025-12-24,132.66,Spotify,Entertainment
+2025-12-24,112.25,Gym,Health
+2025-12-24,182.97,Pharmacy,Health
+2025-12-24,76.72,Netflix,Entertainment
+2025-12-24,69.68,Doctor,Health
+2025-12-25,97.25,Fast Food,Food
+2025-12-25,146.2,Electronics,Shopping
+2025-12-25,36.94,Movie Theater,Entertainment
+2025-12-25,156.35,Pharmacy,Health
+2025-12-25,64.81,Doctor,Health
+2025-12-26,63.18,Doctor,Health
+2025-12-26,43.13,Gas Station,Transport
+2025-12-26,80.69,Netflix,Entertainment
+2025-12-26,252.07,Amazon,Shopping
+2025-12-27,45.35,Amazon,Shopping
+2025-12-27,50.12,Uber,Transport
+2025-12-27,148.37,Electronics,Shopping
+2025-12-27,816.13,Electronics,Shopping
+2025-12-27,142.34,Doctor,Health
+2025-12-27,65.89,Grocery Store,Food
+2025-12-27,211.54,Amazon,Shopping
+2025-12-28,97.99,Bookstore,Shopping
+2025-12-28,73.44,Movie Theater,Entertainment
+2025-12-29,28.16,Bus Fare,Transport
+2025-12-29,50.16,Uber,Transport
+2025-12-29,155.74,Pharmacy,Health
+2025-12-29,111.66,Spotify,Entertainment
+2025-12-30,222.34,Amazon,Shopping
+2025-12-30,152.02,Bookstore,Shopping
+2025-12-30,53.7,Train Ticket,Transport
+2025-12-30,15.91,Concert,Entertainment
+2025-12-30,182.73,Electronics,Shopping
+2025-12-31,62.73,Netflix,Entertainment
+2025-12-31,1550.62,Concert,Entertainment
+2025-12-31,34.86,Concert,Entertainment
+2025-12-31,132.31,Movie Theater,Entertainment
+2025-12-31,93.58,Spotify,Entertainment
+2025-12-31,29.22,Spotify,Entertainment
+2025-12-31,142.67,Electronics,Shopping
+2026-01-01,122.43,Clothing Store,Shopping
+2026-01-01,85.23,Fast Food,Food
+2026-01-01,163.11,Doctor,Health
+2026-01-01,47.33,Concert,Entertainment
+2026-01-01,241.54,Amazon,Shopping
+2026-01-01,4312.52,Employer Inc,Income
+2026-01-02,27.19,Subway,Transport
+2026-01-02,19.43,Train Ticket,Transport
+2026-01-02,1276.47,Landlord LLC,Bills
+2026-01-03,92.98,Restaurant,Food
+2026-01-03,88.23,Amazon,Shopping
+2026-01-03,3.9,Gas Station,Transport
+2026-01-03,3.62,Gas Station,Transport
+2026-01-03,28.52,Restaurant,Food
+2026-01-04,3.37,Gas Station,Transport
+2026-01-04,51.57,Bookstore,Shopping
+2026-01-04,257.61,Bookstore,Shopping
+2026-01-04,116.66,Netflix,Entertainment
+2026-01-05,195.36,City Utilities,Bills
+2026-01-05,51.04,Amazon,Shopping
+2026-01-05,35.06,Gas Station,Transport
+2026-01-05,88.26,Coffee Shop,Food
+2026-01-05,34.53,Amazon,Shopping
+2026-01-06,73.52,Concert,Entertainment
+2026-01-06,79.5,Spotify,Entertainment
+2026-01-06,39.39,Subway,Transport
+2026-01-06,154.59,Pharmacy,Health
+2026-01-06,91.59,Fast Food,Food
+2026-01-06,21.25,Train Ticket,Transport
+2026-01-06,118.84,Amazon,Shopping
+2026-01-08,17.22,Netflix,Entertainment
+2026-01-08,12.74,Uber,Transport
+2026-01-09,38.88,Gym,Health
+2026-01-09,40.21,Uber,Transport
+2026-01-09,16.52,Fast Food,Food
+2026-01-09,155.59,Bookstore,Shopping
+2026-01-10,269.34,Amazon,Shopping
+2026-01-10,292.9,Amazon,Shopping
+2026-01-10,22.73,Train Ticket,Transport
+2026-01-10,161.15,Electronics,Shopping
+2026-01-10,44.6,Doctor,Health
+2026-01-10,41.97,Bus Fare,Transport
+2026-01-10,67.68,Concert,Entertainment
+2026-01-11,42.05,Train Ticket,Transport
+2026-01-11,125.31,Pharmacy,Health
+2026-01-11,35.49,Movie Theater,Entertainment
+2026-01-11,45.46,Coffee Shop,Food
+2026-01-11,120.54,Netflix,Entertainment
+2026-01-11,297.28,Electronics,Shopping
+2026-01-12,43.2,Spotify,Entertainment
+2026-01-13,160.61,Electronics,Shopping
+2026-01-14,17.54,Train Ticket,Transport
+2026-01-14,32.57,Supermarket,Food
+2026-01-14,232.48,Clothing Store,Shopping
+2026-01-15,202.63,Bookstore,Shopping
+2026-01-15,84.87,Bookstore,Shopping
+2026-01-15,133.67,Movie Theater,Entertainment
+2026-01-15,15.99,Netflix,Entertainment
+2026-01-15,85.74,Coffee Shop,Food
+2026-01-15,36.62,Doctor,Health
+2026-01-15,149.29,Doctor,Health
+2026-01-15,125.63,Movie Theater,Entertainment
+2026-01-15,13.76,Uber,Transport
+2026-01-16,66.11,Concert,Entertainment
+2026-01-16,44.26,Movie Theater,Entertainment
+2026-01-16,41.47,Fast Food,Food
+2026-01-16,11.82,Movie Theater,Entertainment
+2026-01-16,54.82,Supermarket,Food
+2026-01-17,27.65,Supermarket,Food
+2026-01-17,123.01,Netflix,Entertainment
+2026-01-17,63.68,Fast Food,Food
+2026-01-17,92.7,Electronics,Shopping
+2026-01-17,189.11,Pharmacy,Health
+2026-01-18,262.08,Clothing Store,Shopping
+2026-01-18,4.99,Bus Fare,Transport
+2026-01-19,65.43,Clothing Store,Shopping
+2026-01-19,38.01,Spotify,Entertainment
+2026-01-20,28.91,Coffee Shop,Food
+2026-01-20,11.54,Uber,Transport
+2026-01-20,36.62,Subway,Transport
+2026-01-20,535.98,Gym,Health
+2026-01-21,46.81,Movie Theater,Entertainment
+2026-01-21,13.39,Bus Fare,Transport
+2026-01-21,265.0,Clothing Store,Shopping
+2026-01-21,59.81,Bookstore,Shopping
+2026-01-22,8.99,Grocery Store,Food
+2026-01-22,69.45,Amazon,Shopping
+2026-01-22,71.61,Netflix,Entertainment
+2026-01-22,156.4,Pharmacy,Health
+2026-01-22,49.77,Uber,Transport
+2026-01-22,97.77,Movie Theater,Entertainment
+2026-01-23,42.93,Doctor,Health
+2026-01-23,81.46,Doctor,Health
+2026-01-23,4.36,Bus Fare,Transport
+2026-01-23,34.63,Bus Fare,Transport
+2026-01-23,89.75,Supermarket,Food
+2026-01-23,47.19,Subway,Transport
+2026-01-24,7.29,Gas Station,Transport
+2026-01-24,172.15,Doctor,Health
+2026-01-24,260.85,Electronics,Shopping
+2026-01-24,145.65,Concert,Entertainment
+2026-01-25,144.04,Electronics,Shopping
+2026-01-25,128.43,Spotify,Entertainment
+2026-01-25,57.42,Grocery Store,Food
+2026-01-25,36.66,Bus Fare,Transport
+2026-01-25,132.08,Concert,Entertainment
+2026-01-25,33.11,Uber,Transport
+2026-01-25,64.66,Movie Theater,Entertainment
+2026-01-26,54.49,Grocery Store,Food
+2026-01-26,44.48,Uber,Transport
+2026-01-26,13.15,Spotify,Entertainment
+2026-01-26,63.41,Coffee Shop,Food
+2026-01-26,86.63,Bookstore,Shopping
+2026-01-26,22.0,Clothing Store,Shopping
+2026-01-27,161.54,Doctor,Health
+2026-01-27,213.86,Bookstore,Shopping
+2026-01-27,48.99,Doctor,Health
+2026-01-27,271.02,Amazon,Shopping
+2026-01-29,166.61,Doctor,Health
+2026-01-29,68.55,Supermarket,Food
+2026-01-29,22.43,Gas Station,Transport
+2026-01-29,72.14,Doctor,Health
+2026-01-29,105.36,Concert,Entertainment
+2026-01-30,182.18,Doctor,Health
+2026-01-30,91.16,Gym,Health
+2026-01-30,70.28,Amazon,Shopping
+2026-01-30,184.49,Gym,Health
+2026-01-30,52.74,Bookstore,Shopping
+2026-01-30,27.0,Doctor,Health
+2026-01-30,21.44,Gym,Health
+2026-01-31,107.65,Concert,Entertainment
+2026-01-31,174.91,Electronics,Shopping
+2026-01-31,266.83,Bookstore,Shopping
+2026-01-31,32.77,Bus Fare,Transport
+2026-01-31,28.79,Coffee Shop,Food
+2026-01-31,154.13,Bookstore,Shopping
+2026-01-31,89.11,Gym,Health
+2026-01-31,233.49,Bookstore,Shopping
+2026-01-31,173.92,Pharmacy,Health
+2026-01-31,275.22,Clothing Store,Shopping
+2026-02-01,34.61,Restaurant,Food
+2026-02-01,4686.82,Employer Inc,Income
+2026-02-01,72.96,Movie Theater,Entertainment
+2026-02-01,140.57,Electronics,Shopping
+2026-02-02,96.31,Fast Food,Food
+2026-02-02,1342.28,Landlord LLC,Bills
+2026-02-02,72.88,Spotify,Entertainment
+2026-02-03,31.73,Supermarket,Food
+2026-02-03,297.14,Clothing Store,Shopping
+2026-02-03,108.63,Concert,Entertainment
+2026-02-03,179.67,Gym,Health
+2026-02-04,132.91,Spotify,Entertainment
+2026-02-04,187.18,Gym,Health
+2026-02-04,96.21,Gym,Health
+2026-02-04,34.07,Gas Station,Transport
+2026-02-04,24.35,Bus Fare,Transport
+2026-02-04,36.94,Uber,Transport
+2026-02-04,86.36,Supermarket,Food
+2026-02-04,67.57,Gym,Health
+2026-02-04,19.93,Doctor,Health
+2026-02-05,109.12,City Utilities,Bills
+2026-02-05,156.28,Gym,Health
+2026-02-05,119.06,Spotify,Entertainment
+2026-02-05,28.69,Train Ticket,Transport
+2026-02-05,151.12,Gym,Health
+2026-02-05,195.94,Bookstore,Shopping
+2026-02-05,220.46,Electronics,Shopping
+2026-02-05,118.1,Movie Theater,Entertainment
+2026-02-05,6.7,Gas Station,Transport
+2026-02-06,67.74,Fast Food,Food
+2026-02-06,54.97,Spotify,Entertainment
+2026-02-06,5.36,Coffee Shop,Food
+2026-02-06,125.18,Bookstore,Shopping
+2026-02-07,19.46,Gas Station,Transport
+2026-02-07,108.36,Gym,Health
+2026-02-07,8.95,Gas Station,Transport
+2026-02-07,50.63,Bus Fare,Transport
+2026-02-07,167.18,Doctor,Health
+2026-02-08,25.31,Movie Theater,Entertainment
+2026-02-09,63.17,Fast Food,Food
+2026-02-09,16.23,Fast Food,Food
+2026-02-11,9.42,Fast Food,Food
+2026-02-11,13.24,Bus Fare,Transport
+2026-02-11,95.27,Coffee Shop,Food
+2026-02-11,44.61,Supermarket,Food
+2026-02-11,114.65,Pharmacy,Health
+2026-02-11,54.68,Train Ticket,Transport
+2026-02-11,100.25,Concert,Entertainment
+2026-02-12,234.56,Amazon,Shopping
+2026-02-12,17.1,Concert,Entertainment
+2026-02-13,19.38,Subway,Transport
+2026-02-13,53.9,Gas Station,Transport
+2026-02-13,4.57,Bus Fare,Transport
+2026-02-13,72.41,Netflix,Entertainment
+2026-02-13,45.84,Coffee Shop,Food
+2026-02-13,292.18,Amazon,Shopping
+2026-02-13,6.85,Gas Station,Transport
+2026-02-13,49.68,Gas Station,Transport
+2026-02-13,143.34,Spotify,Entertainment
+2026-02-13,45.49,Restaurant,Food
+2026-02-13,168.27,Gym,Health
+2026-02-13,31.24,Pharmacy,Health
+2026-02-13,149.33,Netflix,Entertainment
+2026-02-13,85.67,Supermarket,Food
+2026-02-15,15.99,Netflix,Entertainment
+2026-02-15,131.05,Movie Theater,Entertainment
+2026-02-15,179.16,Pharmacy,Health
+2026-02-15,92.91,Netflix,Entertainment
+2026-02-16,16.5,Subway,Transport
+2026-02-16,86.12,Netflix,Entertainment
+2026-02-16,47.95,Concert,Entertainment
+2026-02-16,159.8,Clothing Store,Shopping
+2026-02-16,104.34,Gym,Health
+2026-02-17,10.58,Movie Theater,Entertainment
+2026-02-17,49.21,Supermarket,Food
+2026-02-17,134.61,Gym,Health
+2026-02-17,58.04,Netflix,Entertainment
+2026-02-17,258.7,Electronics,Shopping
+2026-02-18,161.69,Gym,Health
+2026-02-18,53.69,Bus Fare,Transport
+2026-02-18,30.41,Grocery Store,Food
+2026-02-18,26.69,Train Ticket,Transport
+2026-02-19,183.03,Bookstore,Shopping
+2026-02-19,36.86,Spotify,Entertainment
+2026-02-19,130.94,Pharmacy,Health
+2026-02-19,54.7,Gym,Health
+2026-02-19,22.99,Coffee Shop,Food
+2026-02-19,42.17,Movie Theater,Entertainment
+2026-02-19,57.62,Train Ticket,Transport
+2026-02-19,111.94,Bookstore,Shopping
+2026-02-19,95.26,Movie Theater,Entertainment
+2026-02-19,68.78,Electronics,Shopping
+2026-02-20,184.93,Electronics,Shopping
+2026-02-20,174.13,Gym,Health
+2026-02-20,34.73,Subway,Transport
+2026-02-20,52.06,Netflix,Entertainment
+2026-02-21,36.37,Uber,Transport
+2026-02-22,24.99,Gas Station,Transport
+2026-02-22,23.01,Netflix,Entertainment
+2026-02-23,26.06,Pharmacy,Health
+2026-02-23,83.41,Gym,Health
+2026-02-23,68.14,Supermarket,Food
+2026-02-24,50.47,Train Ticket,Transport
+2026-02-24,52.61,Amazon,Shopping
+2026-02-24,87.24,Coffee Shop,Food
+2026-02-25,217.33,Amazon,Shopping
+2026-02-25,184.17,Gym,Health
+2026-02-25,47.5,Gym,Health
+2026-02-26,143.42,Movie Theater,Entertainment
+2026-02-26,66.38,Grocery Store,Food
+2026-02-26,43.74,Concert,Entertainment
+2026-02-26,142.07,Gym,Health
+2026-02-26,152.02,Doctor,Health
+2026-02-26,77.71,Movie Theater,Entertainment
+2026-02-26,132.51,Gym,Health
+2026-02-26,190.84,Pharmacy,Health
+2026-02-26,123.51,Electronics,Shopping
+2026-02-26,128.72,Bookstore,Shopping
+2026-02-27,45.99,Gas Station,Transport
+2026-02-27,39.26,Gym,Health
+2026-02-27,147.56,Amazon,Shopping
+2026-02-27,60.42,Clothing Store,Shopping
+2026-02-27,34.23,Netflix,Entertainment
+2026-02-27,185.42,Gym,Health
+2026-02-27,137.5,Doctor,Health
+2026-02-27,91.69,Gym,Health
+2026-02-27,174.38,Gym,Health
+2026-02-27,90.69,Gym,Health
+2026-02-27,109.29,Bookstore,Shopping
+2026-02-27,90.02,Amazon,Shopping
+2026-02-28,32.7,Netflix,Entertainment
+2026-03-01,247.07,Amazon,Shopping
+2026-03-01,5.75,Coffee Shop,Food
+2026-03-01,4085.36,Employer Inc,Income
+2026-03-01,44.03,Uber,Transport
+2026-03-01,25.52,Movie Theater,Entertainment
+2026-03-01,81.11,Netflix,Entertainment
+2026-03-02,59.88,Bus Fare,Transport
+2026-03-02,20.48,Gas Station,Transport
+2026-03-02,105.92,Pharmacy,Health
+2026-03-02,194.88,Clothing Store,Shopping
+2026-03-02,19.2,Movie Theater,Entertainment
+2026-03-02,185.52,Gym,Health
+2026-03-02,39.31,Bus Fare,Transport
+2026-03-02,24.71,Pharmacy,Health
+2026-03-02,59.05,Netflix,Entertainment
+2026-03-02,1329.56,Landlord LLC,Bills
+2026-03-03,98.47,Movie Theater,Entertainment
+2026-03-03,4.53,Train Ticket,Transport
+2026-03-03,85.89,Spotify,Entertainment
+2026-03-03,97.96,Supermarket,Food
+2026-03-03,49.34,Gas Station,Transport
+2026-03-03,16.87,Spotify,Entertainment
+2026-03-04,110.1,Clothing Store,Shopping
+2026-03-04,128.45,Clothing Store,Shopping
+2026-03-04,37.23,Supermarket,Food
+2026-03-04,59.18,Clothing Store,Shopping
+2026-03-04,172.96,Electronics,Shopping
+2026-03-04,164.83,Electronics,Shopping
+2026-03-05,47.56,Doctor,Health
+2026-03-05,112.09,Doctor,Health
+2026-03-05,262.33,Clothing Store,Shopping
+2026-03-05,178.86,Doctor,Health
+2026-03-05,174.46,City Utilities,Bills
+2026-03-05,40.26,Bus Fare,Transport
+2026-03-05,75.24,Concert,Entertainment
+2026-03-06,44.31,Coffee Shop,Food
+2026-03-06,96.26,Restaurant,Food
+2026-03-06,52.66,Movie Theater,Entertainment
+2026-03-06,16.86,Bus Fare,Transport
+2026-03-06,63.43,Electronics,Shopping
+2026-03-06,196.28,Pharmacy,Health
+2026-03-07,130.76,Movie Theater,Entertainment
+2026-03-07,33.33,Supermarket,Food
+2026-03-07,282.14,Electronics,Shopping
+2026-03-07,71.49,Clothing Store,Shopping
+2026-03-08,167.01,Pharmacy,Health
+2026-03-08,59.31,Spotify,Entertainment
+2026-03-08,70.14,Pharmacy,Health
+2026-03-08,158.2,Gym,Health
+2026-03-08,144.64,Concert,Entertainment
+2026-03-08,25.74,Uber,Transport
+2026-03-09,21.31,Bookstore,Shopping
+2026-03-11,59.62,Bus Fare,Transport
+2026-03-11,212.93,Bookstore,Shopping
+2026-03-11,12.82,Bus Fare,Transport
+2026-03-15,15.99,Netflix,Entertainment
